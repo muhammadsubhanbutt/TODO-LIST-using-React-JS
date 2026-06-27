@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(26, 25, 25);
+    background-image: url(../public/todo.jpg);
+    /* background-repeat: no-repeat; */
+}
+
+.container{
+    width: 45%;
+    min-height: 300px;
+    /* border: 1px solid red; */
+    box-shadow: 2px 2px 2px 2px red;
+    margin: 0 auto;
+    margin-top: 40px;
+    border-radius: 10px;
+    background-color:rgb(25, 36, 36) ;
+    padding: 25px;
+}
+.container h2{
+    text-align: center;
+    color: whitesmoke;
+    padding-top: 15px;
+}
